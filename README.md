@@ -100,7 +100,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Vesselfinder Agentic Access](https://apis.io/agentic-access/vesselfinder/vesselfinder-agentic-access/)
+- [VesselFinder Agentic Access](https://apis.io/agentic-access/vesselfinder/vesselfinder-agentic-access/)
 
 #### JSON Schema (3)
 
@@ -114,7 +114,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Vesselfinder Vessel Structure](https://apis.io/json-structure/vesselfinder/vesselfinder-vessel-structure/)
+- [VesselFinder Vessel Structure](https://apis.io/json-structure/vesselfinder/vesselfinder-vessel-structure/)
 
 #### JSON-LD (1)
 
@@ -132,9 +132,9 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Vesselfinder Container Tracking Example](https://apis.io/examples/vesselfinder/vesselfinder-container-tracking-example/)
-- [Vesselfinder Distance Example](https://apis.io/examples/vesselfinder/vesselfinder-distance-example/)
-- [Vesselfinder Status Example](https://apis.io/examples/vesselfinder/vesselfinder-status-example/)
+- [VesselFinder Container Tracking Example](https://apis.io/examples/vesselfinder/vesselfinder-container-tracking-example/)
+- [VesselFinder Distance Example](https://apis.io/examples/vesselfinder/vesselfinder-distance-example/)
+- [VesselFinder Status Example](https://apis.io/examples/vesselfinder/vesselfinder-status-example/)
 
 #### Collections (22)
 
@@ -174,26 +174,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Vesselfinder Authentication](https://apis.io/security/vesselfinder/vesselfinder-authentication/)
-- [Vesselfinder Domain Security](https://apis.io/security/vesselfinder/vesselfinder-domain-security/)
+- [VesselFinder Authentication](https://apis.io/security/vesselfinder/vesselfinder-authentication/)
+- [VesselFinder Domain Security](https://apis.io/security/vesselfinder/vesselfinder-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Vesselfinder Plans Pricing](https://apis.io/plans/vesselfinder/vesselfinder-plans-pricing/)
+- [VesselFinder Plans Pricing](https://apis.io/plans/vesselfinder/vesselfinder-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Vesselfinder Rate Limits](https://apis.io/rate-limits/vesselfinder/vesselfinder-rate-limits/)
+- [VesselFinder Rate Limits](https://apis.io/rate-limits/vesselfinder/vesselfinder-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Vesselfinder Finops](https://apis.io/finops/vesselfinder/vesselfinder-finops/)
+- [VesselFinder Finops](https://apis.io/finops/vesselfinder/vesselfinder-finops/)
 
 ## Where to find this API
 
@@ -202,6 +202,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.vesselfinder.com/)
 - [Documentation](https://api.vesselfinder.com/docs/)
 - [Getting started](https://api.vesselfinder.com/docs/)
+- [API reference](https://api.vesselfinder.com/llms.txt)
 - [Pricing](https://www.vesselfinder.com/api)
 - [Support](https://www.vesselfinder.com/contact)
 - [Blog](https://www.vesselfinder.com/news)
@@ -211,18 +212,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 44.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 62.7 |
+| Contract quality | 71.9 |
 | Contract governance | 27.3 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 46.4 |
-| Access clarity | 47.4 |
+| Access clarity | 53.2 |
 
-**Agent readiness 19.0** — agent-aware
+**Agent readiness 28.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -232,8 +233,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -247,8 +248,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vesselfinder/](https://apis.io/providers/vesselfinder/).
 
